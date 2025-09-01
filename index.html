@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zipplign - Trends Live Here</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Welcome/Login Screen -->
+        <div id="welcomeScreen" class="screen active">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="background-gradient">
+                        <div class="blur-circle large"></div>
+                        <div class="blur-circle small left"></div>
+                        <div class="blur-circle small right"></div>
+                    </div>
+                    
+                    <div class="welcome-content">
+                        <h1 class="app-title">Zipplign</h1>
+                        
+                        <div class="cta-buttons">
+                            <button class="btn-primary" id="loginBtn">Login</button>
+                            <button class="btn-secondary" id="signupBtn">Sign up</button>
+                            <button class="btn-skip" id="skipBtn">Skip</button>
+                        </div>
+                    </div>
+                    
+                    <div class="wave-pattern"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Onboarding Screen 1 -->
+        <div id="onboarding1" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="onboarding-content">
+                        <div class="progress-dots">
+                            <div class="dot active"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                        
+                        <h2 class="onboarding-title">Never Bored with Zipplign</h2>
+                        <p class="onboarding-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        
+                        <button class="btn-next" id="nextBtn1">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interest Selection Screen -->
+        <div id="interestScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="interest-content">
+                        <button class="btn-skip-top" id="skipInterestBtn">Skip</button>
+                        
+                        <h2 class="interest-title">Select your Interest</h2>
+                        <p class="interest-subtitle">Get personalized content reccomendations</p>
+                        
+                        <div class="search-bar">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search" class="search-input">
+                        </div>
+                        
+                        <div class="interest-grid">
+                            <button class="interest-btn selected" data-interest="comedy">Comedy</button>
+                            <button class="interest-btn" data-interest="love">Love and Dating</button>
+                            <button class="interest-btn" data-interest="learning">Learning</button>
+                            <button class="interest-btn" data-interest="sports">Sports</button>
+                            <button class="interest-btn" data-interest="games">Games</button>
+                            <button class="interest-btn" data-interest="hacks">Life Hacks</button>
+                            <button class="interest-btn selected" data-interest="technology">Technology</button>
+                            <button class="interest-btn" data-interest="family">Family</button>
+                            <button class="interest-btn selected" data-interest="foods">Foods</button>
+                            <button class="interest-btn" data-interest="health">Health</button>
+                        </div>
+                        
+                        <button class="btn-next" id="nextBtn2">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Friends Connection Screen -->
+        <div id="friendsScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="friends-content">
+                        <button class="btn-skip-top" id="skipFriendsBtn">Skip</button>
+                        
+                        <h2 class="friends-title">Connect with your Friends</h2>
+                        
+                        <div class="friends-grid">
+                            <div class="friend-item selected">
+                                <div class="friend-check"><i class="fas fa-check"></i></div>
+                                <span class="friend-name">Adam</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Barbie</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Carollina</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Dejan</span>
+                            </div>
+                            <div class="friend-item selected">
+                                <div class="friend-check"><i class="fas fa-check"></i></div>
+                                <span class="friend-name">Esther</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Frans</span>
+                            </div>
+                            <div class="friend-item selected">
+                                <div class="friend-check"><i class="fas fa-check"></i></div>
+                                <span class="friend-name">Dejan</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Esther</span>
+                            </div>
+                            <div class="friend-item">
+                                <span class="friend-name">Frans</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-next" id="nextBtn3">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Swipe Up Screen -->
+        <div id="swipeScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="swipe-content">
+                        <h2 class="swipe-title">Swipe up</h2>
+                        <p class="swipe-text">Videos are personalized for you based on what you watch, like, & share.</p>
+                        
+                        <div class="phone-outlines">
+                            <div class="phone-outline back"></div>
+                            <div class="phone-outline front"></div>
+                        </div>
+                        
+                        <button class="btn-next" id="startWatchingBtn">Watching starting</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main App Screen -->
+        <div id="mainApp" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island">
+                    <div class="status-dot"></div>
+                </div>
+                <div class="screen-content">
+                    <!-- Top Navigation -->
+                    <div class="top-nav">
+                        <div class="nav-tabs">
+                            <button class="nav-tab">zippers</button>
+                            <button class="nav-tab active">For You</button>
+                            <button class="nav-tab">Live</button>
+                        </div>
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                        </button>
+                    </div>
+
+                    <!-- Video Feed -->
+                    <div class="video-feed" id="videoFeed">
+                        <!-- Video 1 -->
+                        <div class="video-item active" data-video="1">
+                            <div class="video-player">
+                                <video class="video-element" muted loop preload="metadata">
+                                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <div class="video-placeholder video-1">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="video-controls">
+                                            <button class="control-btn play-pause-btn">
+                                                <i class="fas fa-play"></i>
+                                            </button>
+                                            <div class="volume-control">
+                                                <button class="control-btn volume-btn">
+                                                    <i class="fas fa-volume-up"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        <div class="viewer-count">
+                            <span class="count-number">1.3M</span>
+                            <span class="count-label">zippers</span>
+                        </div>
+                        
+                        <button class="visit-btn">Visit Now</button>
+                        
+                        <div class="video-info">
+                            <div class="user-info">
+                                <div class="profile-pic"></div>
+                                <div class="user-details">
+                                    <h3 class="user-name">Fletch Skinner</h3>
+                                    <p class="user-handle">@fletch1200</p>
+                                </div>
+                            </div>
+                            <p class="video-description">
+                                    Amazing dance moves! This is how you do it 🔥 #dance #viral #trending <span class="see-more">See More</span>
+                            </p>
+                            <div class="music-info">
+                                <i class="fas fa-music"></i>
+                                    <span>Under the Stars - Original Sound</span>
+                            </div>
+                        </div>
+                        
+                        <div class="action-buttons">
+                            <div class="action-item">
+                                <i class="fas fa-heart"></i>
+                                    <span class="action-count">2.1K</span>
+                            </div>
+                            <div class="action-item">
+                                <i class="fas fa-comment"></i>
+                                <span class="action-count">589</span>
+                            </div>
+                            <div class="action-item">
+                                <i class="fas fa-bookmark"></i>
+                                <span class="action-count">74</span>
+                            </div>
+                            <div class="action-item">
+                                <i class="fas fa-share"></i>
+                            </div>
+                            <div class="zipp-btn">
+                                <span>Z</span>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Video 2 -->
+                        <div class="video-item" data-video="2">
+                            <div class="video-player">
+                                <video class="video-element" muted loop preload="metadata">
+                                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <div class="video-placeholder video-2">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="video-controls">
+                                            <button class="control-btn play-pause-btn">
+                                                <i class="fas fa-play"></i>
+                                            </button>
+                                            <div class="volume-control">
+                                                <button class="control-btn volume-btn">
+                                                    <i class="fas fa-volume-up"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="viewer-count">
+                                <span class="count-number">856K</span>
+                                <span class="count-label">zippers</span>
+                            </div>
+                            
+                            <button class="visit-btn">Visit Now</button>
+                            
+                            <div class="video-info">
+                                <div class="user-info">
+                                    <div class="profile-pic"></div>
+                                    <div class="user-details">
+                                        <h3 class="user-name">Sarah Johnson</h3>
+                                        <p class="user-handle">@sarahj_art</p>
+                                    </div>
+                                </div>
+                                <p class="video-description">
+                                    Quick art tutorial! Follow for more creative content 🎨 #art #tutorial #creative <span class="see-more">See More</span>
+                                </p>
+                                <div class="music-info">
+                                    <i class="fas fa-music"></i>
+                                    <span>Creative Vibes - Trending Sound</span>
+                                </div>
+                            </div>
+                            
+                            <div class="action-buttons">
+                                <div class="action-item">
+                                    <i class="fas fa-heart"></i>
+                                    <span class="action-count">1.8K</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-comment"></i>
+                                    <span class="action-count">324</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span class="action-count">156</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-share"></i>
+                                </div>
+                                <div class="zipp-btn">
+                                    <span>Z</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video 3 -->
+                        <div class="video-item" data-video="3">
+                            <div class="video-player">
+                                <video class="video-element" muted loop preload="metadata">
+                                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <div class="video-placeholder video-3">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="video-controls">
+                                            <button class="control-btn play-pause-btn">
+                                                <i class="fas fa-play"></i>
+                                            </button>
+                                            <div class="volume-control">
+                                                <button class="control-btn volume-btn">
+                                                    <i class="fas fa-volume-up"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="viewer-count">
+                                <span class="count-number">2.4M</span>
+                                <span class="count-label">zippers</span>
+                            </div>
+                            
+                            <button class="visit-btn">Visit Now</button>
+                            
+                            <div class="video-info">
+                                <div class="user-info">
+                                    <div class="profile-pic"></div>
+                                    <div class="user-details">
+                                        <h3 class="user-name">Mike Chen</h3>
+                                        <p class="user-handle">@mikechen_cooking</p>
+                                    </div>
+                                </div>
+                                <p class="video-description">
+                                    Easy 5-minute pasta recipe! Perfect for busy weeknights 🍝 #cooking #recipe #food <span class="see-more">See More</span>
+                                </p>
+                                <div class="music-info">
+                                    <i class="fas fa-music"></i>
+                                    <span>Kitchen Vibes - Original Sound</span>
+                                </div>
+                            </div>
+                            
+                            <div class="action-buttons">
+                                <div class="action-item">
+                                    <i class="fas fa-heart"></i>
+                                    <span class="action-count">3.2K</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-comment"></i>
+                                    <span class="action-count">892</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span class="action-count">234</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-share"></i>
+                                </div>
+                                <div class="zipp-btn">
+                                    <span>Z</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video 4 -->
+                        <div class="video-item" data-video="4">
+                            <div class="video-player">
+                                <video class="video-element" muted loop preload="metadata">
+                                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <div class="video-placeholder video-4">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="video-controls">
+                                            <button class="control-btn play-pause-btn">
+                                                <i class="fas fa-play"></i>
+                                            </button>
+                                            <div class="volume-control">
+                                                <button class="control-btn volume-btn">
+                                                    <i class="fas fa-volume-up"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="viewer-count">
+                                <span class="count-number">567K</span>
+                                <span class="count-label">zippers</span>
+                            </div>
+                            
+                            <button class="visit-btn">Visit Now</button>
+                            
+                            <div class="video-info">
+                                <div class="user-info">
+                                    <div class="profile-pic"></div>
+                                    <div class="user-details">
+                                        <h3 class="user-name">Emma Wilson</h3>
+                                        <p class="user-handle">@emmaw_fitness</p>
+                                    </div>
+                                </div>
+                                <p class="video-description">
+                                    Morning workout routine! Start your day right 💪 #fitness #workout #motivation <span class="see-more">See More</span>
+                                </p>
+                                <div class="music-info">
+                                    <i class="fas fa-music"></i>
+                                    <span>Workout Energy - Trending Sound</span>
+                                </div>
+                            </div>
+                            
+                            <div class="action-buttons">
+                                <div class="action-item">
+                                    <i class="fas fa-heart"></i>
+                                    <span class="action-count">1.5K</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-comment"></i>
+                                    <span class="action-count">267</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span class="action-count">89</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-share"></i>
+                                </div>
+                                <div class="zipp-btn">
+                                    <span>Z</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video 5 -->
+                        <div class="video-item" data-video="5">
+                            <div class="video-player">
+                                <video class="video-element" muted loop preload="metadata">
+                                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <div class="video-placeholder video-5">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="video-controls">
+                                            <button class="control-btn play-pause-btn">
+                                                <i class="fas fa-play"></i>
+                                            </button>
+                                            <div class="volume-control">
+                                                <button class="control-btn volume-btn">
+                                                    <i class="fas fa-volume-up"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="viewer-count">
+                                <span class="count-number">1.1M</span>
+                                <span class="count-label">zippers</span>
+                            </div>
+                            
+                            <button class="visit-btn">Visit Now</button>
+                            
+                            <div class="video-info">
+                                <div class="user-info">
+                                    <div class="profile-pic"></div>
+                                    <div class="user-details">
+                                        <h3 class="user-name">Alex Rodriguez</h3>
+                                        <p class="user-handle">@alexr_comedy</p>
+                                    </div>
+                                </div>
+                                <p class="video-description">
+                                    POV: You're trying to be productive but your brain has other plans 😂 #comedy #relatable #funny <span class="see-more">See More</span>
+                                </p>
+                                <div class="music-info">
+                                    <i class="fas fa-music"></i>
+                                    <span>Comedy Gold - Original Sound</span>
+                                </div>
+                            </div>
+                            
+                            <div class="action-buttons">
+                                <div class="action-item">
+                                    <i class="fas fa-heart"></i>
+                                    <span class="action-count">4.7K</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-comment"></i>
+                                    <span class="action-count">1.2K</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-bookmark"></i>
+                                    <span class="action-count">456</span>
+                                </div>
+                                <div class="action-item">
+                                    <i class="fas fa-share"></i>
+                                </div>
+                                <div class="zipp-btn">
+                                    <span>Z</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scroll Indicators -->
+                    <div class="scroll-indicator" id="scrollIndicator">
+                        <div class="scroll-dot active" data-video="1"></div>
+                        <div class="scroll-dot" data-video="2"></div>
+                        <div class="scroll-dot" data-video="3"></div>
+                        <div class="scroll-dot" data-video="4"></div>
+                        <div class="scroll-dot" data-video="5"></div>
+                    </div>
+
+                    <!-- Bottom Navigation -->
+                    <div class="bottom-nav">
+                        <button class="nav-icon">
+                            <i class="fas fa-home"></i>
+                        </button>
+                        <button class="nav-icon">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="create-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <button class="nav-icon">
+                            <i class="fas fa-comment"></i>
+                        </button>
+                        <button class="nav-icon">
+                            <i class="fas fa-user"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Screen -->
+        <div id="profileScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="profile-content">
+                        <!-- Top Bar -->
+                        <div class="profile-top-bar">
+                            <button class="back-btn">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="share-btn">
+                                <i class="fas fa-share"></i>
+                            </button>
+                            <button class="notification-btn">
+                                <i class="fas fa-bell"></i>
+                            </button>
+                        </div>
+
+                        <!-- Profile Header -->
+                        <div class="profile-header">
+                            <div class="profile-pic-large"></div>
+                            <div class="profile-info">
+                                <h2 class="profile-name">Fletch Skinner</h2>
+                                <button class="dropdown-btn">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <p class="profile-handle">@Fletch Skinner342</p>
+                                <div class="profile-actions">
+                                    <button class="action-btn primary">zippers</button>
+                                    <button class="action-btn secondary">Message</button>
+                                    <button class="more-btn">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">1.3K</span>
+                                <span class="stat-label">zipping</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">1.3M</span>
+                                <span class="stat-label">zippers</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">26.8M</span>
+                                <span class="stat-label">Like</span>
+                            </div>
+                        </div>
+
+                        <!-- Bio -->
+                        <div class="profile-bio">
+                            <p>on a mission to inspire all people at every age to live unapologetically free 🤩</p>
+                            <div class="bio-links">
+                                <span class="bio-link">#fletchskinner.com</span>
+                                <span class="bio-link">
+                                    <i class="fab fa-instagram"></i>
+                                    Instagram
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Content Tabs -->
+                        <div class="content-tabs">
+                            <button class="tab-btn active">Zippclip</button>
+                            <button class="tab-btn">Saved</button>
+                            <button class="tab-btn">Private</button>
+                            <button class="tab-btn">Likes</button>
+                        </div>
+
+                        <!-- Content Grid -->
+                        <div class="content-grid">
+                            <div class="content-item featured">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">4742 views</span>
+                            </div>
+                            <div class="content-item">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">2373 views</span>
+                            </div>
+                            <div class="content-item">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">4742 views</span>
+                            </div>
+                            <div class="content-item">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">1283 views</span>
+                            </div>
+                            <div class="content-item">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">9548 views</span>
+                            </div>
+                            <div class="content-item">
+                                <div class="content-placeholder"></div>
+                                <span class="view-count">1283 views</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Create Content Screen -->
+        <div id="createScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="create-content">
+                        <!-- Top Bar -->
+                        <div class="create-top-bar">
+                            <button class="back-btn">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <h2 class="create-title">Create Zippclip</h2>
+                            <button class="post-btn">Post</button>
+                        </div>
+
+                        <!-- Recording Area -->
+                        <div class="recording-area">
+                            <div class="camera-view">
+                                <div class="camera-placeholder">
+                                    <i class="fas fa-camera"></i>
+                                    <p>Tap to start recording</p>
+                                </div>
+                                <div class="recording-controls">
+                                    <button class="record-btn">
+                                        <i class="fas fa-circle"></i>
+                                    </button>
+                                    <button class="flip-btn">
+                                        <i class="fas fa-sync-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Editing Tools -->
+                        <div class="editing-tools">
+                            <div class="tool-section">
+                                <h3>Add Music</h3>
+                                <div class="music-selector">
+                                    <button class="music-btn">
+                                        <i class="fas fa-music"></i>
+                                        Choose Song
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-section">
+                                <h3>Effects</h3>
+                                <div class="effects-grid">
+                                    <button class="effect-btn">Filter 1</button>
+                                    <button class="effect-btn">Filter 2</button>
+                                    <button class="effect-btn">Filter 3</button>
+                                    <button class="effect-btn">Filter 4</button>
+                                </div>
+                            </div>
+
+                            <div class="tool-section">
+                                <h3>Text & Stickers</h3>
+                                <div class="text-tools">
+                                    <button class="text-btn">
+                                        <i class="fas fa-font"></i>
+                                        Add Text
+                                    </button>
+                                    <button class="sticker-btn">
+                                        <i class="fas fa-smile"></i>
+                                        Stickers
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Screen -->
+        <div id="searchScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="search-content">
+                        <!-- Top Bar -->
+                        <div class="search-top-bar">
+                            <button class="back-btn">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <div class="search-input-container">
+                                <i class="fas fa-search"></i>
+                                <input type="text" placeholder="Search Zipplign" class="main-search-input">
+                            </div>
+                        </div>
+
+                        <!-- Search Categories -->
+                        <div class="search-categories">
+                            <button class="category-btn active">All</button>
+                            <button class="category-btn">Zippclips</button>
+                            <button class="category-btn">Users</button>
+                            <button class="category-btn">Sounds</button>
+                            <button class="category-btn">Hashtags</button>
+                        </div>
+
+                        <!-- Trending -->
+                        <div class="trending-section">
+                            <h3>Trending</h3>
+                            <div class="trending-items">
+                                <div class="trending-item">
+                                    <span class="trend-number">#1</span>
+                                    <span class="trend-text">#zipplign</span>
+                                    <span class="trend-count">1.2M posts</span>
+                                </div>
+                                <div class="trending-item">
+                                    <span class="trend-number">#2</span>
+                                    <span class="trend-text">#dance</span>
+                                    <span class="trend-count">890K posts</span>
+                                </div>
+                                <div class="trending-item">
+                                    <span class="trend-number">#3</span>
+                                    <span class="trend-text">#comedy</span>
+                                    <span class="trend-count">567K posts</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recent Searches -->
+                        <div class="recent-searches">
+                            <h3>Recent Searches</h3>
+                            <div class="recent-items">
+                                <div class="recent-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>dance challenge</span>
+                                    <button class="remove-btn">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                <div class="recent-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>@fletchskinner</span>
+                                    <button class="remove-btn">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom Navigation -->
+                <div class="bottom-nav">
+                    <button class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="create-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-comment"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Messages Screen -->
+        <div id="messagesScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="chat-container">
+                        <!-- Chat Header -->
+                        <div class="chat-header">
+                            <button class="back-btn">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <div class="chat-user-info">
+                                <div class="chat-avatar"></div>
+                                <div class="chat-user-details">
+                                    <h3 class="chat-user-name">Sarah Johnson</h3>
+                                    <span class="chat-status">Online</span>
+                                </div>
+                            </div>
+                            <div class="chat-actions">
+                                <button class="chat-action-btn">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                                <button class="chat-action-btn">
+                                    <i class="fas fa-video"></i>
+                                </button>
+                                <button class="chat-action-btn">
+                                    <i class="fas fa-ellipsis-v"></i>
+                            </button>
+                            </div>
+                        </div>
+
+                        <!-- Chat Messages -->
+                        <div class="chat-messages" id="chatMessages">
+                            <!-- Message from other user -->
+                            <div class="message-bubble received">
+                                <div class="message-content">
+                                    <p>Hey! Loved your latest zippclip! 🔥</p>
+                                    <span class="message-time">2:30 PM</span>
+                                    </div>
+                                </div>
+
+                            <!-- Message from current user -->
+                            <div class="message-bubble sent">
+                                <div class="message-content">
+                                    <p>Thank you! I'm glad you enjoyed it 😊</p>
+                                    <span class="message-time">2:32 PM</span>
+                                </div>
+                            </div>
+
+                            <!-- Message from other user -->
+                            <div class="message-bubble received">
+                                <div class="message-content">
+                                    <p>Your dance moves are incredible! How long have you been dancing?</p>
+                                    <span class="message-time">2:33 PM</span>
+                                    </div>
+                            </div>
+
+                            <!-- Message from current user -->
+                            <div class="message-bubble sent">
+                                <div class="message-content">
+                                    <p>I've been dancing for about 5 years now. Started with hip-hop and now I'm exploring different styles!</p>
+                                    <span class="message-time">2:35 PM</span>
+                                </div>
+                            </div>
+
+                            <!-- Message from other user -->
+                            <div class="message-bubble received">
+                                <div class="message-content">
+                                    <p>That's amazing! Do you have any tips for beginners?</p>
+                                    <span class="message-time">2:36 PM</span>
+                                    </div>
+                            </div>
+
+                            <!-- Typing indicator -->
+                            <div class="typing-indicator">
+                                <div class="typing-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                </div>
+                            </div>
+
+                        <!-- Chat Input -->
+                        <div class="chat-input-container">
+                            <div class="chat-input-wrapper">
+                                <button class="chat-attachment-btn">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                                <div class="chat-input-field">
+                                    <input type="text" placeholder="Type a message..." id="chatInput">
+                                    <button class="chat-emoji-btn">
+                                        <i class="fas fa-smile"></i>
+                                    </button>
+                                    </div>
+                                <button class="chat-send-btn" id="chatSendBtn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <!-- Bottom Navigation -->
+                <div class="bottom-nav">
+                    <button class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="create-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-comment"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal Profile Screen -->
+        <div id="personalProfileScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="personal-profile-content">
+                        <!-- Top Bar -->
+                        <div class="profile-top-bar">
+                            <h2 class="profile-title">My Profile</h2>
+                            <div class="profile-actions">
+                                <button class="profile-action-btn">
+                                    <i class="fas fa-cog"></i>
+                                </button>
+                                <button class="profile-action-btn">
+                                    <i class="fas fa-share"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Profile Header -->
+                        <div class="personal-profile-header">
+                            <div class="personal-profile-pic">
+                                <div class="profile-avatar-large"></div>
+                                <button class="edit-profile-btn">
+                                    <i class="fas fa-camera"></i>
+                                </button>
+                            </div>
+                            <div class="personal-profile-info">
+                                <h2 class="personal-profile-name">Your Name</h2>
+                                <p class="personal-profile-handle">@yourusername</p>
+                                <p class="personal-profile-bio">Welcome to my Zipplign profile! 🎉</p>
+                                
+                                <div class="personal-profile-actions">
+                                    <button class="edit-profile-action-btn">Edit Profile</button>
+                                    <button class="share-profile-action-btn">Share Profile</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Stats -->
+                        <div class="personal-profile-stats">
+                            <div class="personal-stat-item">
+                                <span class="personal-stat-number">12</span>
+                                <span class="personal-stat-label">Zippclips</span>
+                            </div>
+                            <div class="personal-stat-divider"></div>
+                            <div class="personal-stat-item">
+                                <span class="personal-stat-number">1.2K</span>
+                                <span class="personal-stat-label">Followers</span>
+                            </div>
+                            <div class="personal-stat-divider"></div>
+                            <div class="personal-stat-item">
+                                <span class="personal-stat-number">856</span>
+                                <span class="personal-stat-label">Following</span>
+                            </div>
+                            <div class="personal-stat-divider"></div>
+                            <div class="personal-stat-item">
+                                <span class="personal-stat-number">5.2K</span>
+                                <span class="personal-stat-label">Likes</span>
+                            </div>
+                        </div>
+
+
+
+                        <!-- Personal Content Grid -->
+                        <div class="personal-content-grid">
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">1.2K views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>245</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">856 views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>189</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">2.1K views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>567</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">743 views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>123</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">1.8K views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>445</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="personal-content-item">
+                                <div class="personal-content-placeholder"></div>
+                                <div class="personal-content-overlay">
+                                    <span class="personal-view-count">934 views</span>
+                                    <button class="personal-content-action">
+                                        <i class="fas fa-heart"></i>
+                                        <span>234</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+                
+                <!-- Bottom Navigation -->
+                <div class="bottom-nav">
+                    <button class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="create-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-comment"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Screen -->
+        <div id="settingsScreen" class="screen">
+            <div class="phone-frame">
+                <div class="dynamic-island"></div>
+                <div class="screen-content">
+                    <div class="settings-content">
+                        <!-- Top Bar -->
+                        <div class="settings-top-bar">
+                            <button class="back-btn">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <h2 class="settings-title">Settings</h2>
+                        </div>
+
+                        <!-- Settings Sections -->
+                        <div class="settings-sections">
+                            <!-- Account Section -->
+                            <div class="settings-section">
+                                <h3>Account</h3>
+                                <div class="settings-items">
+                                    <div class="settings-item">
+                                        <i class="fas fa-user"></i>
+                                        <span>Edit Profile</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-lock"></i>
+                                        <span>Privacy</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Security</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Content Section -->
+                            <div class="settings-section">
+                                <h3>Content</h3>
+                                <div class="settings-items">
+                                    <div class="settings-item">
+                                        <i class="fas fa-eye"></i>
+                                        <span>Content Preferences</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-bell"></i>
+                                        <span>Notifications</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-download"></i>
+                                        <span>Download Settings</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Support Section -->
+                            <div class="settings-section">
+                                <h3>Support</h3>
+                                <div class="settings-items">
+                                    <div class="settings-item">
+                                        <i class="fas fa-question-circle"></i>
+                                        <span>Help Center</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-bug"></i>
+                                        <span>Report a Problem</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="settings-item">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span>About</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Logout Section -->
+                            <div class="settings-section">
+                                <div class="settings-items">
+                                    <div class="settings-item logout">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        <span>Log Out</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom Navigation -->
+                <div class="bottom-nav">
+                    <button class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="create-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-comment"></i>
+                    </button>
+                    <button class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Zipplign</h2>
+            <form class="auth-form">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showSignup">Sign up</a></p>
+        </div>
+    </div>
+
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Join Zipplign</h2>
+            <form class="auth-form">
+                <input type="text" placeholder="Username" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+            <p>Already have an account? <a href="#" id="showLogin">Login</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
